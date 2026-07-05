@@ -15,23 +15,16 @@
     z-index:10;
 }
 
-.booking-popup input{
-    width:100%;
-    height:50px;
-    padding:0 15px;
-    border:none;
-    border-radius:8px;
-    outline:none;
-    font-size:15px;
-    background:#fff;
-    color:#333;
-    appearance:auto;
-    -webkit-appearance:auto;
+.booking-popup input[type="date"]{
+    position:relative;
+    cursor:pointer;
 }
 
-.booking-popup input[type="date"]{
-    min-width:180px;
+.booking-popup input[type="date"]::-webkit-calendar-picker-indicator{
+    opacity:1;
     cursor:pointer;
+    width:22px;
+    height:22px;
 }
 
 .booking-popup button{
