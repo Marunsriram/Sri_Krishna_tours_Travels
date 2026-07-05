@@ -1,0 +1,101 @@
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:80px;
+    background:rgba(0,0,0,0.55);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 50px;
+    z-index:999;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-area img{
+    width: 80px;
+    height: 70px;
+}
+
+.logo-area h2{
+    color:#ffffff;
+    font-size:22px;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    color:oklch(24.798% 0.16751 264.939);
+    font-weight:600;
+    position:relative;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    bottom:-6px;
+    left:0;
+    width:0;
+    height:2px;
+    background:#ffc107;
+    transition:0.3s;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.menu-btn{
+    display:none;
+    font-size:30px;
+    color:hwb(0 100% 0%);
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+
+.nav-links{
+    position:absolute;
+    top:80px;
+    left:0;
+    width:100%;
+    flex-direction:column;
+    background:#001f3f;
+    display:none;
+    padding:20px;
+    text-align:center;
+}
+
+.nav-links.active{
+    display:flex;
+}
+
+.menu-btn{
+    display:block;
+}
+
+.logo-area h2{
+    color:#001f3f;
+}
+
+.logo-area img{
+    width:55px;
+    height:55px;
+}
+
+.logo-area h2{
+    font-size:16px;
+}
+
+}

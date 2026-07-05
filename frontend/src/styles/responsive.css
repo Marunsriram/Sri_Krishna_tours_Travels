@@ -1,0 +1,81 @@
+@media (max-width: 992px) {
+
+  .navbar {
+    padding: 20px;
+  }
+
+  .logo-area h2 {
+    font-size: 18px;
+  }
+
+  .navbar nav {
+    gap: 20px;
+  }
+
+  .slideshow {
+    height: 500px;
+  }
+
+  .slide {
+    height: 500px;
+  }
+
+  .booking-popup {
+    flex-direction: column;
+    width: 95%;
+    bottom: 20px;
+  }
+
+}
+
+@media (max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    height:auto;
+    padding:15px;
+  }
+
+  .navbar nav{
+    margin-top:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .slideshow{
+    height:420px;
+  }
+
+  .slide{
+    height:420px;
+  }
+
+}
+
+@media(max-width:480px){
+
+.logo-area h2{
+
+font-size:16px;
+
+}
+
+.booking-popup{
+
+padding:20px;
+
+}
+
+.booking-popup h2{
+
+font-size:20px;
+
+}
+
+.booking-popup button{
+
+width:100%;
+
+}
+
+}
