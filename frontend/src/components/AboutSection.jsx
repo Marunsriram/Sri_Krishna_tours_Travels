@@ -5,7 +5,7 @@ function AboutSection() {
       <div className="about-image">
 
         <img
-          src="/images/logo2.png"
+          src="/images/logo.png"
           alt="Sri Krishna Tours & Travels"
         />
 
