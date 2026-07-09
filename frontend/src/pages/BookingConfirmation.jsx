@@ -10,7 +10,7 @@ function BookingConfirmation() {
 
     const confirmBooking = () => {
 
-        const message = `*Sri Krishna Tours & Travels*
+        const message = `*Sree Krishna Tours & Travels*
 
 New Booking Request
 

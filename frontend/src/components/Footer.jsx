@@ -6,7 +6,7 @@ function Footer() {
 
         <div>
 
-          <h2>Sri Krishna Tours & Travels</h2>
+          <h2>Sree Krishna Tours & Travels</h2>
 
           <p>
             Safe, Comfortable & Affordable Travel Services.
@@ -36,7 +36,7 @@ function Footer() {
 
           <p>📞 +91 9994404216</p>
 
-          <p>✉ srikrishna8821@gmail.com</p>
+          <p>✉ sreekrishna8821@gmail.com</p>
 
         </div>
 
@@ -44,7 +44,7 @@ function Footer() {
 
       <div className="copyright">
 
-        © 2026 Sri Krishna Tours & Travels. All Rights Reserved.
+        © 2026 Sree Krishna Tours & Travels. All Rights Reserved.
 
       </div>
 

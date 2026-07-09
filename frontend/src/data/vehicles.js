@@ -14,7 +14,7 @@ const vehicles = [
     {
         id: 3,
         name: "Toyota Etios",
-        capacity: "7 Seater",
+        capacity: "4 Seater",
         image: "/images/vehicles/Etios.jpg"
     },
     {

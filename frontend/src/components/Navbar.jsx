@@ -11,7 +11,7 @@ function Navbar() {
 
             <div className="logo-area">
                 <img src="/images/logo.png" alt="logo" />
-                <h2>Sri Krishna Tours & Travels</h2>
+                <h2>Sree Krishna Tours & Travels</h2>
             </div>
 
             <nav className={`nav-links ${open ? "active" : ""}`}>
