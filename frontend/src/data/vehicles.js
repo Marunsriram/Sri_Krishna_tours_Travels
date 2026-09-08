@@ -29,18 +29,7 @@ const vehicles = [
         capacity: "7 Seater Luxury",
         image: "/images/vehicles/Urbania.jpg"
     },
-    {
-        id: 6,
-        name: "Bus",
-        capacity: "7 Seater Luxury",
-        image: "/images/vehicles/Bus.jpg"
-    },
-    {
-        id: 6,
-        name: "Bus Sleeper",
-        capacity: "7 Seater Luxury",
-        image: "/images/vehicles/Bus Sleeper.jpg"
-    }
+   
 ];
 
 export default vehicles;
